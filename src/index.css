@@ -1,0 +1,47 @@
+/* src/index.css
+   ─────────────────────────────────────────────────────────────
+   These three @tailwind lines inject Tailwind's generated CSS.
+   Below that, a few global tweaks to personalise the feel.
+   ─────────────────────────────────────────────────────────────
+*/
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Smooth scrolling for anchor links ───────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Thin custom scrollbar — warm tone ───────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e08050;   /* terra-light */
+  border-radius: 99px;
+}
+
+/* ── Remove default focus ring; add a warm one ───────────────── */
+:focus-visible {
+  outline: 2px solid #c96a3a;
+  outline-offset: 2px;
+}
+
+/* ── line-clamp utility (fallback for older Tailwind) ────────── */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
